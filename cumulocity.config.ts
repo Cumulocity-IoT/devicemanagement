@@ -143,6 +143,7 @@ export default {
       [`device-parameters-ui-plugin@${version.split('.')[0]}-stable`]: [
         'deviceParametersFeatureProvider',
       ],
+      [`ai-plugins@${version.split('.')[0]}-stable`]: ['assistantAgentProviders'],
     },
   },
   buildTime: {
