@@ -144,6 +144,7 @@ export default {
         'deviceParametersFeatureProvider',
       ],
       [`ai-plugins@${version.split('.')[0]}-stable`]: ['assistantAgentProviders'],
+      [`dtm-plugins@${version.split('.')[0]}-stable`]: ['AssetPropertiesWidgetModule'],
     },
   },
   buildTime: {
